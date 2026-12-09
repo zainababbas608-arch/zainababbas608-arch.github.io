@@ -3,8 +3,17 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Zainab Abbas — Data Analyst Portfolio</title>
-<meta name="description" content="Portfolio of Zainab Abbas — Data Science student specializing in data analysis, dashboards, and predictive modeling.">
+<title>Zainab Abbas — Data Science Portfolio</title>
+<meta name="description" content="Zainab Abbas — BS Data Science student in Karachi building end-to-end data projects: fraud detection with PySpark and Kafka, a Kubernetes private cloud, and analytics dashboards.">
+<meta name="author" content="Zainab Abbas">
+<meta name="theme-color" content="#0f2743">
+<link rel="canonical" href="https://zainababbas608-arch.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Zainab Abbas — Data Science Portfolio">
+<meta property="og:description" content="End-to-end data projects: big-data fraud detection, a Kubernetes private cloud, retail analytics and ML models.">
+<meta property="og:url" content="https://zainababbas608-arch.github.io/">
+<meta name="twitter:card" content="summary">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230e9f8a'/%3E%3Ctext x='32' y='42' font-family='Arial' font-size='28' font-weight='700' fill='white' text-anchor='middle'%3EZA%3C/text%3E%3C/svg%3E">
 <style>
   :root{
     --navy:#0f2743; --navy2:#16375c; --teal:#0e9f8a; --teal-d:#0b7f6e;
@@ -62,7 +71,8 @@
   .card h3{color:var(--navy);font-size:1.05rem;margin-bottom:8px}
   .card p{font-size:.9rem;color:var(--muted);flex:1}
   .card .links{margin-top:14px;display:flex;gap:14px}
-  .card .links a{font-size:.85rem;font-weight:600;margin-right:14px}
+  .card .links a{font-size:.85rem;font-weight:600}
+  .card .note{font-size:.78rem;color:var(--muted);margin-top:8px;font-style:italic}
   .badge{display:inline-block;background:var(--teal);color:#fff;font-size:.68rem;font-weight:700;letter-spacing:.6px;
     text-transform:uppercase;padding:3px 9px;border-radius:4px;margin-bottom:10px;align-self:flex-start}
   .badge.alt{background:var(--navy2)}
@@ -82,44 +92,57 @@
   .contact .btns{justify-content:center}
   footer{background:var(--navy);color:#9db2c7;text-align:center;padding:18px 0;font-size:.85rem}
 
+  .btn.ghost.dark{border-color:var(--navy2);color:var(--navy2)}
+  .btn.ghost.dark:hover{background:var(--bg)}
+  .skip{position:absolute;left:-999px;top:8px;background:var(--teal);color:#fff;padding:8px 14px;border-radius:6px;z-index:20}
+  .skip:focus{left:8px}
+  a:focus-visible{outline:3px solid var(--teal);outline-offset:2px;border-radius:4px}
+  section{scroll-margin-top:56px}
+
   @media(max-width:600px){header h1{font-size:1.8rem}section{padding:40px 0}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.card,.btn{transition:none}.card:hover{transform:none}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
 <header id="top">
   <div class="wrap">
-    <div class="avatar">ZA</div>
+    <div class="avatar" aria-hidden="true">ZA</div>
     <h1>Zainab Abbas</h1>
-    <div class="tag">Data Analyst | Data Science &amp; Analytics</div>
+    <div class="tag">Data Science · Analytics · Data Engineering</div>
     <p class="sub">I turn raw data into decisions — building predictive models, interactive dashboards, and
       analyses that surface the drivers behind operational and business outcomes.</p>
     <div class="btns">
       <a class="btn primary" href="#projects">View My Work</a>
       <a class="btn ghost" href="https://github.com/zainababbas608-arch" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/zainab-abbas-b10195317/" target="_blank" rel="noopener">LinkedIn</a>
       <a class="btn ghost" href="mailto:zaynababbas314@gmail.com">Email Me</a>
     </div>
     <div class="meta">Karachi, Pakistan &nbsp;|&nbsp; +92 318 2678451</div>
   </div>
 </header>
 
-<nav>
+<nav aria-label="Sections">
   <div class="wrap">
     <a href="#about">About</a>
     <a href="#skills">Skills</a>
     <a href="#projects">Projects</a>
-    <a href="#experience">Experience</a>
+    <a href="#leadership">Leadership</a>
     <a href="#education">Education</a>
     <a href="#contact">Contact</a>
   </div>
 </nav>
 
+<main id="main">
+
 <section id="about" class="about">
   <div class="wrap">
     <h2>About Me</h2>
     <p>I'm a final-year <span class="hl">BS Data Science</span> student at Ziauddin University with hands-on
-      experience in <span class="hl">data analysis, machine learning, and dashboarding</span>. I've worked as an
-      AI &amp; Data Science intern at Habib Bank Limited, evaluating LLM and RAG systems on structured datasets.</p>
+      experience in <span class="hl">data analysis, machine learning, and dashboarding</span>. I build projects end to end — from big-data pipelines with
+      PySpark and Kafka, to a Kubernetes-hosted application with monitoring and load tests, to analytics
+      dashboards backed by tested SQL.</p>
     <p>My projects span the full analytics workflow: collecting and cleaning data, engineering features,
       building and comparing models, and presenting results through <span class="hl">interactive dashboards
       and clear visualizations</span>. I'm particularly interested in applying these skills to
@@ -135,14 +158,17 @@
       <div class="skill"><h3>Data Analysis</h3><p>Exploratory analysis, statistics, trend and driver analysis on structured datasets.</p></div>
       <div class="skill"><h3>Machine Learning</h3><p>Classification and regression, feature engineering, model evaluation and comparison.</p></div>
       <div class="skill"><h3>Dashboards &amp; Visualization</h3><p>Interactive Streamlit and React dashboards, Matplotlib/Seaborn charting.</p></div>
-      <div class="skill"><h3>Data Engineering</h3><p>SQL, REST APIs, cloud data storage (Firebase Firestore), scheduled data pipelines.</p></div>
+      <div class="skill"><h3>Data Engineering</h3><p>SQL and PostgreSQL, PySpark batch pipelines, Kafka streaming, REST APIs and scheduled data collection.</p></div>
+      <div class="skill"><h3>Cloud &amp; DevOps</h3><p>Docker, Kubernetes (scaling, probes, persistent volumes), Prometheus/Grafana monitoring, GitHub Actions CI.</p></div>
     </div>
     <div class="chips">
       <span class="chip">Python</span><span class="chip">SQL</span><span class="chip">Pandas</span>
       <span class="chip">NumPy</span><span class="chip">Scikit-learn</span><span class="chip">PySpark</span>
       <span class="chip">Kafka</span><span class="chip">Matplotlib</span>
       <span class="chip">Streamlit</span><span class="chip">GeoPandas</span><span class="chip">Flask</span>
-      <span class="chip">React</span><span class="chip">Docker</span><span class="chip">Firebase</span>
+      <span class="chip">React</span><span class="chip">FastAPI</span><span class="chip">PostgreSQL</span>
+      <span class="chip">Docker</span><span class="chip">Kubernetes</span><span class="chip">Prometheus</span>
+      <span class="chip">Grafana</span><span class="chip">Firebase</span>
       <span class="chip">Jupyter</span><span class="chip">Statistics</span>
     </div>
   </div>
@@ -153,87 +179,61 @@
     <h2>Projects</h2>
     <div class="grid">
 
-      <div class="card">
+      <article class="card">
         <span class="badge">Featured</span>
-        <h3>Pakistan Weather Dashboard</h3>
-        <p>End-to-end analytics pipeline: collects live weather data for 7 cities via the Open-Meteo API, stores
-          history in Firebase Firestore, serves it through a Flask REST API, and visualizes it in a React
-          dashboard with trend charts — deployed with Docker and CI/CD.</p>
-        <div class="links">
-          <a href="https://zainababbas608-arch.github.io/WeatherDashboard/" target="_blank" rel="noopener">Live Demo →</a>
-          <a href="https://github.com/zainababbas608-arch/WeatherDashboard" target="_blank" rel="noopener">GitHub →</a>
-        </div>
-      </div>
+        <h3>Credit Card Fraud Detection</h3>
+        <p>Big-data pipeline (PySpark in Docker) on the IEEE-CIS dataset: a gradient-boosted tree model, tuned for heavily imbalanced data, feeds a Streamlit dashboard for fraud officers and a live Kafka streaming alert monitor. Delivered with an IEEE-format report.</p>
+        <div class="links"><a href="https://github.com/zainababbas608-arch/Credit-Card-Fraud-Detection" target="_blank" rel="noopener">GitHub →</a></div>
+      </article>
 
-      <div class="card">
-        <span class="badge alt">Dashboard</span>
-        <h3>Salary Dashboard</h3>
-        <p>Interactive dashboard (Python, SQL, Streamlit) visualizing global data-science salary trends by role,
-          level, and location for real-time benchmarking.</p>
-        <div class="links"><a href="https://github.com/zainababbas608-arch/DS-Salary-Dashboard" target="_blank" rel="noopener">GitHub →</a></div>
-      </div>
+      <article class="card">
+        <span class="badge alt">Cloud</span>
+        <h3>Student Services Portal — Private Cloud</h3>
+        <p>Three-tier private cloud on Kubernetes: a FastAPI portal with session-token auth and per-student authorization, PostgreSQL and MinIO on persistent volumes, autoscaling (2–5 replicas), Prometheus/Grafana monitoring, Locust capacity tests and a 27-check security probe.</p>
+        <div class="links"><a href="https://github.com/zainababbas608-arch/student-portal-private-cloud" target="_blank" rel="noopener">GitHub →</a> <a href="https://github.com/zainababbas608-arch/student-portal-private-cloud/blob/master/docs/REPORT.md" target="_blank" rel="noopener">Report →</a></div>
+      </article>
 
-      <div class="card">
+      <article class="card">
         <span class="badge">Analytics</span>
         <h3>SmartMart Retail Analytics</h3>
-        <p>Retail KPI dashboard on the Kaggle Superstore data: a cleaning pipeline, a SQLite schema with SQL KPI
-          queries checked by tests and a reconciliation script, and a Streamlit app with filters, KPI cards and
-          product, regional and customer views.</p>
+        <p>Retail KPI dashboard on the Kaggle Superstore data: a cleaning pipeline with data-quality checks, a SQLite schema with SQL KPI queries verified by tests, and a Streamlit app with filters, KPI cards and product, regional and customer views.</p>
         <div class="links"><a href="https://smartmart-analysis.streamlit.app/" target="_blank" rel="noopener">Live App →</a> <a href="https://github.com/zainababbas608-arch/smartmart-analytics" target="_blank" rel="noopener">GitHub →</a></div>
-      </div>
+      </article>
 
-      <div class="card">
-        <span class="badge alt">Big Data</span>
-        <h3>Credit Card Fraud Detection</h3>
-        <p>End-to-end big data pipeline (PySpark in Docker) on the IEEE-CIS dataset: a gradient-boosted tree
-          model flags fraudulent transactions in highly imbalanced data, feeding a Streamlit officer dashboard
-          and a live Kafka streaming alert monitor.</p>
-        <div class="links"><a href="https://github.com/zainababbas608-arch/Credit-Card-Fraud-Detection" target="_blank" rel="noopener">GitHub →</a></div>
-      </div>
+      <article class="card">
+        <span class="badge alt">Full Stack</span>
+        <h3>Pakistan Weather Dashboard</h3>
+        <p>Collects daily weather for 7 cities from the Open-Meteo API into Firebase Firestore, serves it through a Flask REST API with an AI chatbot, and shows it in a React dashboard — containerised with Docker and checked by GitHub Actions CI.</p>
+        <p class="note">Free hosting: the first load can take up to a minute while the backend wakes up.</p>
+        <div class="links"><a href="https://zainababbas608-arch.github.io/WeatherDashboard/" target="_blank" rel="noopener">Live Demo →</a> <a href="https://github.com/zainababbas608-arch/WeatherDashboard" target="_blank" rel="noopener">GitHub →</a></div>
+      </article>
 
-      <div class="card">
-        <span class="badge">Cloud</span>
-        <h3>Student Services Portal</h3>
-        <p>Three-tier private cloud on Kubernetes: a FastAPI student portal with session-token
-          authentication, PostgreSQL and MinIO on persistent volumes, health probes, HPA (2–5
-          replicas), Prometheus/Grafana monitoring and Locust capacity tests.</p>
-        <div class="links"><a href="https://github.com/zainababbas608-arch/student-portal-private-cloud" target="_blank" rel="noopener">GitHub →</a> <a href="https://github.com/zainababbas608-arch/student-portal-private-cloud/blob/master/docs/REPORT.md" target="_blank" rel="noopener">Report →</a></div>
-      </div>
-
-      <div class="card">
-        <span class="badge alt">Machine Learning</span>
-        <h3>Cricket Prediction Model</h3>
-        <p>ML model (Scikit-learn, Pandas) predicting cricket match outcomes from historical match and player
-          data, with feature engineering on batting, bowling, and venue statistics.</p>
+      <article class="card">
+        <span class="badge">Machine Learning</span>
+        <h3>Cricket Win Predictor</h3>
+        <p>Calibrated win-probability model for Pakistan vs Sri Lanka ODIs, trained on 2,500+ matches of Cricsheet ball-by-ball data with engineered form, head-to-head and venue features, out-of-fold evaluation and a reliability check.</p>
         <div class="links"><a href="https://github.com/zainababbas608-arch/Cricket-Prediction-Model" target="_blank" rel="noopener">GitHub →</a></div>
-      </div>
+      </article>
+
+      <article class="card">
+        <span class="badge alt">Dashboard</span>
+        <h3>Data Science Salary Dashboard</h3>
+        <p>Five public salary datasets merged and cleaned into one, explored in a Streamlit dashboard, with a Random Forest model that estimates salary from role, experience, location, education and industry.</p>
+        <div class="links"><a href="https://github.com/zainababbas608-arch/DS-Salary-Dashboard" target="_blank" rel="noopener">GitHub →</a></div>
+      </article>
 
     </div>
   </div>
 </section>
 
-<section id="experience">
+<section id="leadership">
   <div class="wrap">
-    <h2>Experience</h2>
-
-    <div class="item">
-      <div class="top">
-        <h3>Habib Bank Limited (HBL), Karachi</h3>
-        <span class="date">Jun 2024 – Aug 2024</span>
-      </div>
-      <div class="role">AI &amp; Data Science Intern</div>
-      <ul>
-        <li>Evaluated LLM responses using cosine and contextual similarity, precision, and accuracy metrics to measure semantic accuracy and model performance.</li>
-        <li>Researched and benchmarked Phi-3 and LLaMA 3 models for domain-specific RAG applications, analyzing retrieval and response generation pipelines.</li>
-        <li>Worked with structured datasets to validate and benchmark model outputs, helping the team select the best model and reduce manual review effort.</li>
-        <li>Delivered a technical presentation on model evaluation and RAG systems.</li>
-      </ul>
-    </div>
+    <h2>Leadership</h2>
 
     <div class="item">
       <div class="top">
         <h3>IEEE Student Branch</h3>
-        <span class="date">Leadership</span>
+        <span class="date">Ziauddin University</span>
       </div>
       <div class="role">Director of Finance</div>
       <ul>
@@ -263,13 +263,16 @@
 <section id="contact" class="contact">
   <div class="wrap">
     <h2>Get In Touch</h2>
-    <p>I'm actively looking for data analyst opportunities. If you'd like to discuss my work or a role, I'd love to hear from you.</p>
+    <p>I'm actively looking for data analyst and data science opportunities. If you'd like to discuss my work or a role, I'd love to hear from you.</p>
     <div class="btns">
       <a class="btn primary" href="mailto:zaynababbas314@gmail.com">Email Me</a>
-      <a class="btn ghost" style="border-color:var(--navy2);color:var(--navy2)" href="https://github.com/zainababbas608-arch" target="_blank" rel="noopener">GitHub</a>
+      <a class="btn ghost dark" href="https://www.linkedin.com/in/zainab-abbas-b10195317/" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost dark" href="https://github.com/zainababbas608-arch" target="_blank" rel="noopener">GitHub</a>
     </div>
   </div>
 </section>
+
+</main>
 
 <footer>
   <div class="wrap">© 2026 Zainab Abbas — Built with plain HTML, CSS &amp; a love of clean data.</div>
